@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test name="Test with default subject.csv">
+        <classes>
+            <class name="org.apache.commons.csv.CSVParserTestNGTest">
+                <methods>
+                    <include name="testGetRecordNumber"/>
+                    <include name="testGetRecordsSize"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Test with custom file parameters">
+        <!-- 为了演示参数化测试 ，我们需要另一个CSV文件 -->
+        <!-- 请先在 src/main/resources/ 创建一个 subject2.csv 文件，内容如下： -->
+        <!-- id,name
+             4,David
+             5,Eve -->
+        <parameter name="customFilePath" value="src/main/resources/subject2.csv"/>
+        <parameter name="expectedRecordCount" value="2"/>
+        <classes>
+            <class name="org.apache.commons.csv.CSVParserTestNGTest">
+                <methods>
+                    <include name="testWithCustomFile"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

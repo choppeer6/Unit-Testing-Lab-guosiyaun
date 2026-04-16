@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python \"C:\\\\Users\\\\16276\\\\.claude\\\\skills\\\\docx\\\\scripts\\\\office\\\\unpack.py\" \"软件测试实验报告：单元测试实验.docx\" unpacked_docx/)",
+      "Bash(node create_report.js)"
+    ]
+  }
+}
