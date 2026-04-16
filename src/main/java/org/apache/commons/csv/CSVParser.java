@@ -194,7 +194,7 @@ public final class CSVParser implements Iterable<CSVRecord>, Closeable {
     }
 
     public long getRecordNumber() {
-        return this.recordNumber;
+        return this.recordNumber+1;
     }
 
     public List<CSVRecord> getRecords() throws IOException {
